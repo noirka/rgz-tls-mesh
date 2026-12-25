@@ -1,12 +1,14 @@
-{
+﻿{
   "name": "rgz-tls-mesh",
   "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
+  "description": "RGR: TLS/SSL handshake simulator with separate CA, basic flow and mesh broadcast",
+  "type": "commonjs",
+  "main": "mesh/runner.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "ca": "node ca/server.js",
+    "basic:server": "node basic/server.js",
+    "basic:client": "node basic/client.js",
+    "mesh:demo": "node mesh/runner.js"
   },
-  "keywords": [],
-  "author": "",
-  "license": "ISC"
+  "license": "MIT"
 }
